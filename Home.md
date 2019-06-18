@@ -1,1 +1,1 @@
-Welcome to the WarCraftScriptWiki wiki!
+Welcome to the WarCraft Script Wiki!
